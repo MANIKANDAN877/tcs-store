@@ -1,0 +1,61 @@
+body {
+    background: #f1ebff;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    height: 8px;
+    background: #673ab7;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.description {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.field {
+    margin-bottom: 25px;
+}
+
+.field label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.submit-btn {
+    background: #673ab7;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background: #5a2ea6;
+}
